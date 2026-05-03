@@ -1,0 +1,6 @@
+{
+  "name": "ForgeVision AI",
+  "description": "Python-powered Industrial Design and Sourcing Dashboard. Synthesize engineering blueprints and orchestration of multi-agent supplier research using Gemini 1.5 Flash and Streamlit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI-powered design", "Multi-agent research"]
+}
